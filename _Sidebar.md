@@ -1,4 +1,7 @@
-**Table of Contents:**
+# TOC
+* [[Home]]
+
+## CCW Laws
 * [[Indiana Concealed Carry Laws]]
 
 ------------------
