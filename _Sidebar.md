@@ -1,8 +1,8 @@
 ------------------
 
-<p align="center"><strong><a href="https://shop.planetargon.com/products/ohmyzsh-t-shirts">Get a t-shirt!</a></strong></p>
+<p align="center"><strong><a href="https://serp.ly/ccw">GET YOUR CONCEALED CARRY PERMIT</a></strong></p>
 
-<p align="center"><a href="https://shop.planetargon.com/products/ohmyzsh-t-shirts"><img width="100%" alt="Black Oh My Zsh t-shirt" src="https://cdn.shopify.com/s/files/1/0101/8752/products/IMG_7672_1024x1024.jpg"></a>
+<p align="center"><a href="https://serp.ly/ccw"><img width="100%" alt="Black Oh My Zsh t-shirt" src="https://miro.medium.com/v2/1*UmVcdbz7GlGdNVJMx2tkag.png"></a>
 </p>
 
 <p align="center"><strong><a href="https://shop.planetargon.com/collections/everything/products/ohmyzsh-logo-stickers">Get stickers!</a></strong></p>
