@@ -6,7 +6,7 @@
 
 <br><br><br>
 
-<p align="center"><a href="https://shop.planetargon.com/collections/everything/products/ohmyzsh-stickers-set-of-3-stickers"><img src="https://4leads.ag/wp-content/uploads/2023/07/4leads-blog-cta-quatro-formas-de-posicionar-o-botao-de-acao-no-site.png" alt="Oh My Zsh stickers" width="100%"></a></p>
+<p align="center"><a href="https://serp.ly/ccw"><img src="https://4leads.ag/wp-content/uploads/2023/07/4leads-blog-cta-quatro-formas-de-posicionar-o-botao-de-acao-no-site.png" alt="Oh My Zsh stickers" width="100%"></a></p>
 
 <br><br><br>
 
