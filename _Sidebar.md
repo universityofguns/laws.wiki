@@ -1,4 +1,4 @@
-* [[USA Gun Laws]]
+* [[USA Firearm Laws]]
 * [[Concealed Carry Laws]]
 * [[Open Carry Laws]]
 
