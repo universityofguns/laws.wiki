@@ -6,7 +6,6 @@
 ------------------
 ------------------
 
-<br><br><br><br><br><br>
 
 <a href="https://serp.ly/ccw"><img width="100%" alt="" src="https://miro.medium.com/v2/1*UmVcdbz7GlGdNVJMx2tkag.png"></a>
 
