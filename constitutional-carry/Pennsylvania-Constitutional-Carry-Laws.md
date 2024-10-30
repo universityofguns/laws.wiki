@@ -18,7 +18,12 @@ Beyond high-profile tragedies, gun violence remains a pervasive issue affecting 
 
 Efforts by state legislators to address gun safety concerns must navigate a delicate balance, respecting the rights of lawful gun owners while striving to enhance public safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Regulations
 
@@ -34,7 +39,14 @@ Key provisions of Pennsylvania’s gun laws include mandatory background checks 
 
 While the state does not enforce a waiting period for firearm purchases and lacks an assault weapons ban, it does prohibit certain individuals from firearm possession and imposes penalties for supplying firearms to prohibited persons or minors.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Pennsylvania License to Carry Firearms
 

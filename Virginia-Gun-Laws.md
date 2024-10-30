@@ -16,7 +16,12 @@ The Commonwealth of Virginia has a long history with gun regulations. Its first 
 
 In recent years, the state enacted new measures aimed at preventing gun violence. This included a move toward universal background checks on firearm purchases and the passage of an extreme risk protective order law. Other laws sought to strengthen restrictions imposed on those convicted of domestic violence and encourage the safe storage of firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Age Requirements and Background Checks
 
@@ -113,7 +118,14 @@ The following items are illegal in Virginia:
 
 There is no waiting period for purchasing a firearm.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Who May Not Own Firearms
 

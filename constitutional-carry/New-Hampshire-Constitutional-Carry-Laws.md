@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control remains a contentious issue in the United States, balancing federal constitutional rights with concerns over public safety. Regulation primarily occurs through state and federal laws, often leaving states to take the lead due to federal legislative challenges.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Impact of U.S. Supreme Court Decisions
 
@@ -22,7 +27,14 @@ Recent U.S. Supreme Court decisions have significantly influenced gun rights. In
 
 In New York Rifle & Pistol Association v. Bruen (2022), the Court ruled against strict “may issue” concealed carry permit policies, reinforcing the right to carry firearms for self-defense in public.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### State Responses and Legislative Trends
 

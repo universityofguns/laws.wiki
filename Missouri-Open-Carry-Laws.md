@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Missouri’s gun laws have undergone significant changes, reflecting the state’s dedication to preserving Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Missouri’s gun laws and regulations from 2013 to 2023, presented in bullet points:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Key Legislative Changes (2013–2023)
 
@@ -70,7 +75,14 @@ Proposed legislation aims to enhance firearm training requirements for concealed
 
 Missouri reviews its “Stand Your Ground” law to assess its impact on self-defense rights and community safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2023 — Enhanced Reporting of Mental Health Records
 

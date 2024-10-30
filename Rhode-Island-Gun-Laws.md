@@ -21,7 +21,12 @@ In 2022, the Rhode Island General Assembly passed three significant gun control 
   * An increase in the minimum age to purchase firearms from 18 to 21 years.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### General Overview of Rhode Island Firearm Laws
 
@@ -80,7 +85,14 @@ The following items are illegal in Rhode Island:
 
 There is a mandatory seven-day waiting period between the application to purchase a firearm and the delivery of the firearm to the purchaser.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Who May Not Own Firearms
 

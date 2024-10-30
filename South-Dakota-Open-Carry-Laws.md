@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 South Dakota’s approach to gun laws reflects minimal restrictions compared to many states, balancing federal guidelines with state-specific regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal and State Context
 
@@ -24,7 +29,14 @@ Federal laws set foundational rules for firearm ownership, including restriction
 
 Since 2019, South Dakota allows permitless carry, permitting individuals aged 18 and above, without disqualifying state or federal factors, to carry firearms openly or concealed. The state does not regulate assault weapons, large-capacity magazines, or ghost guns, emphasizing personal responsibility in compliance with laws.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Carry Permits
 

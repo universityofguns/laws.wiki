@@ -20,7 +20,12 @@ In 2022, the Rhode Island General Assembly passed three new gun control laws, al
 
 Rhode Island’s firearm laws are among the stricter ones in the country. Legislators aim to balance reducing gun violence with respecting the rights of law-abiding gun owners, a complex task in a nation with diverse views on gun regulation.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Oversight
 
@@ -30,7 +35,14 @@ Federal oversight of firearms is limited, managed by the Bureau of Alcohol, Toba
 
 Most gun control regulations are set at the state level, covering issues like concealed carry permits, waiting periods for gun purchases, and restrictions on firearm possession in public places and vehicles. The Second Amendment guarantees individuals’ rights to bear arms for self-defense, a principle broadened in recent U.S. Supreme Court interpretations, such as in the case of New York Rifle & Pistol Association v. Bruen (2022). This ruling set stricter criteria for government regulations affecting gun rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Rhode Island Gun Control Laws Overview
 

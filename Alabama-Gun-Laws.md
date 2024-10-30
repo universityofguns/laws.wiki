@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 The state of Alabama has one of the largest populations of gun owners in the United States, and its gun laws have been under scrutiny for many years. In the past decade, Alabama’s gun laws have experienced significant changes, impacting gun owners, sellers, and users. This article will examine these changes and explore their implications on gun laws and regulation changes in Alabama.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Historical Perspective
 
@@ -32,7 +37,14 @@ Under the permitless carry law, anyone over the age of 21 can carry a handgun co
 
 Opponents of the law fear it will lead to more gun-related deaths, given that people who are untrained will be carrying handguns without restrictions. Those who support the permitless carry law assert that it empowers citizens, who should not require permits to exercise their constitutional rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Stricter Gun Dealer Laws
 

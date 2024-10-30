@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, Kansas has seen significant changes in its gun laws, aiming to balance Second Amendment rights with public safety concerns. This article provides an updated overview of key developments in Kansas’ gun laws and regulations:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Concealed Carry Law Enhancement
 
@@ -56,7 +61,14 @@ Kansas tightens the background check process for concealed carry permit applican
 
 Legislation is introduced to require reporting lost or stolen firearms to law enforcement, aiming to prevent potential diversion to illegal markets.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — “Red Flag” Law Consideration
 

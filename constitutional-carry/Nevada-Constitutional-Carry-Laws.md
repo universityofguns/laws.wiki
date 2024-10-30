@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Nevada, known for its historical ties to gunslingers and mining towns, faced a significant shift in the gun control debate following a tragic incident. In 2017, a gunman opened fire on the Route 91 Harvest Music Festival in Las Vegas from a 32nd-floor hotel suite, killing 58 people and injuring hundreds more. This remains the deadliest mass shooting in American history and prompted Nevada to revisit its gun control laws.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Key Legislative Changes Post-Tragedy
 
@@ -43,7 +48,14 @@ Nevada’s firearm regulations are relatively limited:
 
 However, Nevada bans bump stocks, undetectable “ghost” guns, and requires background checks for private sales and transfers of firearms through a licensed dealer.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Open and Concealed Carry
 

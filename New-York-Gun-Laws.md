@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, New York’s gun laws have evolved significantly, reflecting the state’s commitment to enacting comprehensive firearm regulations prioritizing public safety. From background checks to assault weapon bans, these developments underscore New York’s dedication to rigorous firearm oversight. This article provides an overview of the key updates in New York’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — SAFE Act Enactment:
 
@@ -50,7 +55,14 @@ Over the past ten years, New York’s gun laws have evolved significantly, refle
   * Focus on reducing potential firearm-related violence.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2018 — Extreme Risk Protection Orders (ERPOs) Implementation:
 

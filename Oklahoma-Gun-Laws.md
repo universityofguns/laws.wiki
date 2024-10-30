@@ -16,7 +16,12 @@ Federal and state gun control laws regulate the manufacture, purchase, sale, use
 
 Federal laws cover the manufacture of firearms and the licensing of gun dealers, restricting the ownership and possession of certain dangerous weapons and identifying individuals prohibited from having guns, such as convicted felons and those convicted of domestic violence.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 The federal government enforces U.S. law through agencies like the Federal Bureau of Investigation (FBI) and the Bureau of Alcohol, Tobacco, Firearms, and Explosives (ATF). Congress created the National Instant Criminal Background Check System (NICS) to assist federal, state, and local law enforcement in keeping guns out of the hands of those who cannot have them.
 
@@ -98,7 +103,14 @@ Oklahoma Statutes Title 21, Crime and Punishments, Chapter 53, Manufacturing, Se
   * Procedure for application — Section 1290.12
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

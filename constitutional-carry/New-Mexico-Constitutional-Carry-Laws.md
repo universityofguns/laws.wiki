@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun violence in American cities and mass shootings nationwide continue to spark debates on gun control laws. In 2023, New Mexico Governor Michelle Lujan Grisham declared a public health emergency in response to escalating gun violence, prompted by several tragic incidents involving children.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 Her administration initially imposed restrictions on open and concealed carry in Albuquerque and Bernalillo County through public health orders, which were later adjusted following legal challenges from gun rights advocates. Balancing the rights of gun owners with public safety remains a complex issue amid polarized political climates.
 
@@ -24,7 +29,14 @@ Federal law, anchored in the Second Amendment, safeguards citizens’ rights to 
 
 Federal firearm laws oversee interstate commerce, including licensing, taxation, and the lawful manufacture, sale, and possession of specific firearms. Licensed dealers are required to conduct criminal background checks through the National Instant Criminal Background Check System (NICS), preventing felons, drug users, and others prohibited by law from accessing firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### New Mexico’s Gun Control Laws
 

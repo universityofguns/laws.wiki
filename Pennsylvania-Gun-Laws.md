@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Pennsylvania has relatively stringent gun laws compared to other states. The Pennsylvania General Assembly, which is politically divided with Republicans controlling the State Senate and Democrats controlling the State House, often experiences a political stalemate on gun control. State law maintains several regulations aimed at balancing the right to firearm ownership with laws that combat gun violence.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Gun Purchase Regulations
 
@@ -111,7 +116,14 @@ A person may not possess a firearm in Pennsylvania if they:
   * Are otherwise prohibited from firearm possession under federal law
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### License Required?
 

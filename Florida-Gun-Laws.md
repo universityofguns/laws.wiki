@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Florida’s gun laws have seen significant changes over the past decade, reflecting efforts to balance Second Amendment rights with public safety concerns. This overview highlights key developments in Florida’s gun laws from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Stand Your Ground Law Review (2013)
 
@@ -32,7 +37,14 @@ Florida enhances background checks by increasing the sharing of mental health re
 
 Proposals to allow open carry of firearms in Florida spark discussions on public safety and law enforcement impacts.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Red Flag Law Consideration (2017)
 

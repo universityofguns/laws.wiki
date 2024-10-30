@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Oklahoma, like other states, balances gun rights with public safety through state and federal laws regulating firearms and ammunition. Here’s a detailed look at Oklahoma’s gun laws:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### State Regulations
 
@@ -33,7 +38,14 @@ Oklahoma is known for its gun-friendly laws, prioritizing the rights of law-abid
   * **Prohibited Persons** : It is illegal to possess firearms if convicted of a felony, adjudicated as mentally incompetent, or illegally in the U.S. Noncitizens and minors under 18 generally cannot possess firearms.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Carry Laws
 

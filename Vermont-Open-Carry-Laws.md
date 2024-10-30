@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, Vermont’s gun laws have experienced notable changes, reflecting the state’s commitment to balancing Second Amendment rights and evolving perspectives on public safety. From background checks to firearm storage, these developments underscore Vermont’s dedication to responsible firearm ownership. This article provides an overview of the key updates in Vermont’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Milestones (2013–2023)
 
@@ -46,7 +51,14 @@ Adoption of laws allowing law enforcement to seek temporary firearm removal from
 
 Introduction of legislation requiring comprehensive background checks for all firearm purchases, including private sales.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2020 — Enhanced Oversight of Firearms Dealers
 

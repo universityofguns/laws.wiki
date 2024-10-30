@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Rhode Island’s approach to gun regulation reflects a balance between public safety and Second Amendment rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Changes
 
@@ -28,7 +33,14 @@ Federal law, overseen by the ATF, sets minimal standards for firearms transactio
 
 Recent U.S. Supreme Court decisions, like New York Rifle & Pistol Association v. Bruen (2022), emphasize individual rights to bear arms for self-defense. This has influenced challenges to state and local gun regulations based on historical firearm regulation standards.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Rhode Island Gun Control Laws Overview
 

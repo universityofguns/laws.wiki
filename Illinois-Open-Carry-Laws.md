@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Illinois’ gun laws have experienced significant evolution to address the state’s unique challenges and foster responsible firearm ownership. From background checks to concealed carry regulations, these developments aim to strike a balance between Second Amendment rights and public safety. This article presents an in-depth overview of the key advancements in Illinois’ gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Concealed Carry Law Implementation
 
@@ -56,7 +61,14 @@ Illinois tightens the background check process for concealed carry permit applic
 
 Illinois improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — “Red Flag” Law Implementation
 

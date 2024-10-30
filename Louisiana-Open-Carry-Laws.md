@@ -18,7 +18,12 @@ Louisiana maintains some of the most permissive gun laws in the United States, r
 
 Louisiana does not require a license or permit to own firearms and imposes no state-level restrictions on assault weapons or large-capacity magazines. However, federal law mandates background checks for purchases through licensed dealers, excluding private sales.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Constitutional Basis
 
@@ -36,7 +41,14 @@ Louisiana is a “shall issue” state for concealed carry permits. Applicants m
 
 Carrying firearms, whether openly or concealed, is prohibited in specific locations, including law enforcement facilities, courthouses, schools, places of worship, and establishments with alcohol permits.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Legislative Efforts
 

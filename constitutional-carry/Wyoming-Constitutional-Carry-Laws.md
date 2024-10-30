@@ -16,7 +16,12 @@ Wyoming gun control laws are among the least restrictive in the United States, p
 
 Wyoming seeks to balance individual rights to bear arms set forth in the Second Amendment to the U.S. Constitution with legitimate public safety concerns. It must also comply with federal firearm restrictions, including prohibitions on ownership or possession of firearms by individuals under indictment for or convicted of a felony, those convicted of a misdemeanor domestic violence offense, and those currently subject to a domestic violence protection order.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Wyoming Gun Control Laws
 
@@ -87,7 +92,14 @@ Wyoming’s gun laws can be found in Wyoming Statutes, Title 6, Chapter 8, Secti
 
 Wyoming does not prohibit specific firearms but bans the use of a fully automatic weapon to take wildlife under its hunting regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

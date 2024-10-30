@@ -12,7 +12,12 @@
 
 Connecticut has undergone significant changes in its gun laws over the past decade, emphasizing firearm safety and responsible ownership. This guide provides an overview of key developments in Connecticut’s gun laws from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Comprehensive Firearm Safety Law (2013)
 
@@ -30,7 +35,14 @@ The state implemented “risk warrant” laws, allowing temporary firearm remova
 
 Legislation mandated serialization and documentation of “ghost guns” to prevent the creation of untraceable firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### “Bump Stock” Ban (2017)
 

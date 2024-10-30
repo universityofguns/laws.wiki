@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Delaware has seen significant changes in its gun laws over the past decade, focusing on enhancing firearm safety and responsible ownership. This guide provides a detailed overview of key developments in Delaware’s gun laws from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Background Checks for All Firearm Sales (2013)
 
@@ -32,7 +37,14 @@ Legislation was passed to prohibit individuals convicted of misdemeanor domestic
 
 Delaware enforced stricter restrictions on firearm ownership for individuals deemed a danger to themselves or others due to mental health concerns.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### “Red Flag” Law Implementation (2017)
 

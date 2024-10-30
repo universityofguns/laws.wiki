@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control is a contentious issue in the United States, where state laws complement federal regulations. New Jersey stands out for its strict gun control measures, reflecting consensus among state legislators and the governor’s office in recent years.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Public Safety Concerns and Constitutional Rights
 
@@ -24,7 +29,14 @@ Discussions on gun control often revolve around concerns over gun violence. Stat
 
 Recent legal developments, including the 2022 U.S. Supreme Court ruling in New York State Rifle & Pistol Association v. Bruen, have reshaped gun rights litigation. This decision invalidated restrictive state concealed carry permit systems, establishing new standards for evaluating state regulations that may infringe on Second Amendment rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Federal Firearms Regulations
 

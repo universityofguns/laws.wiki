@@ -16,7 +16,12 @@ Federal and state gun control laws place limits on the purchase, use, and posses
 
 A major limitation on gun restrictions appears in the Second Amendment of the U.S. Constitution. In recent years, the U.S. Supreme Court has affirmed the right to bear arms as an individual right to own guns for self-defense and other lawful reasons. In assessing the constitutionality of laws that restrict the possession of firearms, the focus is on whether the law is consistent with regulations of guns at the time of the Constitution’s adoption.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Ohio Gun Control Laws
 
@@ -114,7 +119,14 @@ The following firearms are illegal in Ohio, with limited exceptions for law enfo
 
 Ohio does not require a waiting period to purchase a firearm.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### Prohibited Persons
 

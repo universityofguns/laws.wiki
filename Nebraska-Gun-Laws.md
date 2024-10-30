@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Nebraska’s gun laws have experienced notable changes, reflecting the state’s commitment to preserving Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Nebraska’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Law Simplification** : Nebraska enacts legislation to streamline the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Enhanced Reporting of Mental Health Records** : Nebraska improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
@@ -35,7 +40,14 @@ Over the past ten years, Nebraska’s gun laws have experienced notable changes,
 
 Nebraska’s gun laws have evolved significantly over the past decade, reflecting the state’s dedication to responsible firearm ownership and community safety. From concealed carry regulations to discussions on “stand your ground” laws and background check enhancements, these changes underscore Nebraska’s commitment to a balanced approach to firearm regulation. As the state continues to adapt its laws, it remains essential for stakeholders, policymakers, and citizens to engage in informed discussions that prioritize individual rights alongside community security.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Overview of Nebraska Gun Laws
 

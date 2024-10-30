@@ -18,7 +18,12 @@ South Carolina navigates a complex landscape of gun rights and regulations, infl
 
 Following tragic events like the Charleston church shooting in 2015, South Carolina legislators periodically review gun laws to balance public safety with Second Amendment rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal and State Regulation
 
@@ -32,7 +37,14 @@ Recent U.S. Supreme Court decisions affirm an individual’s right to own firear
 
 South Carolina does not require a permit to purchase or own a firearm and imposes no waiting period for buyers. However, the state prohibits certain categories of individuals from gun ownership.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Carry Laws
 

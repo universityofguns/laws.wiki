@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control remains a contentious issue at both state legislatures and in Congress, balancing Second Amendment rights with public safety concerns. North Carolina’s gun laws reflect this delicate balance, aiming to uphold gun owners’ rights while ensuring public safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -28,7 +33,14 @@ North Carolina’s laws can exceed federal regulations in restricting firearms. 
 
 Although federal law mandates background checks for purchases from licensed dealers, North Carolina closed the background check loophole for handgun purchases through its now-repealed pistol purchase permit law.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### License and Carry Laws
 

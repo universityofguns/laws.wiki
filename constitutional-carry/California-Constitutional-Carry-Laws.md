@@ -16,7 +16,12 @@ California has some of the most restrictive gun control laws in the United State
 
 The Giffords Law Center to Prevent Gun Violence rates California’s gun safety laws highly, giving them an “A” rating. Lawmakers face the challenge of balancing gun violence prevention with gun owners’ rights, particularly following recent U.S. Supreme Court rulings on the Second Amendment.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -60,7 +65,14 @@ California’s gun laws are among the strictest in the country. Understanding th
 
 ### Relevant Statutes
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### California Penal Code
 

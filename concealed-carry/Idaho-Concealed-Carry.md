@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Idaho is a shall-issue state for concealed carry, with concealed weapon licenses issued at the local level by county sheriffs. No license is needed to purchase a firearm from a private individual, no background check is required, there is no waiting period, and there is no firearms registration in the state. Background checks are required if purchasing a handgun from a Federal Firearms Licensee (FFL). However, an Idaho Concealed Weapons License (CWL) exempts the holder from the federal requirement of a background check prior to the purchase of a firearm.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Open Carry
 
@@ -55,7 +60,14 @@ A person using force or deadly force in defense of a habitation, place of busine
 
 A person is released from liability when protecting oneself or family by reasonable means necessary or when coming to the aid of another whom he or she reasonably believes to be in imminent danger of or the victim of aggravated assault, robbery, rape, murder, or other heinous crime.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Definitions
 
@@ -119,7 +131,13 @@ Idaho is a shall-issue state. This means Idaho officials must issue concealed ca
 
 Yes, without a license. Any person who is at least 18 years old and legally entitled to possess a firearm can open carry.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Weapons Other Than Handguns Allowed
 
@@ -623,5 +641,5 @@ $15 for renewals. Additional fees may apply for processing and background checks
 
 * * *
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 

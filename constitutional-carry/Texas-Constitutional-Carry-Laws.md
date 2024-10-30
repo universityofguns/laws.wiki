@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Texas has some of the most permissive gun laws in the United States. While certain firearms and ammunition types like machine guns, sawed-off shotguns, silencers, armor-piercing bullets, zip guns, and explosive weapons are generally prohibited unless federally registered, Texas does not impose a waiting period for firearm purchases. Additionally, the state allows qualified individuals to carry concealed handguns with the appropriate permit.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Relevant Statutes (Laws)
 
@@ -73,7 +78,14 @@ Texas imposes restrictions on firearm ownership in the following cases:
 
 **Open Carry Allowed?** Texas law prohibits the open carry of loaded or unloaded handguns without a carry license. However, individuals with a handgun license can openly carry a holstered handgun.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Eligibility for a Concealed Carry License
 

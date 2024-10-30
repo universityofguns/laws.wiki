@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Mississippi’s gun laws have seen notable changes, reflecting the state’s commitment to safeguarding Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Mississippi’s gun laws and regulations from 2013 to 2023, presented in bullet points:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Enhanced Concealed Carry Law
 
@@ -48,7 +53,14 @@ The state tightens the background check process for concealed carry permit appli
 
 Mississippi introduces regulations requiring reporting lost or stolen firearms to law enforcement, aiming to prevent potential diversion to illegal markets.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2021 — Firearm Training Requirements for Concealed Carry
 

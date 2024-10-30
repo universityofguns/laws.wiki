@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Wisconsin’s gun laws have undergone significant changes, reflecting the state’s dedication to preserving Second Amendment rights while addressing evolving perspectives on public safety. From background checks to concealed carry, these developments emphasize Wisconsin’s commitment to responsible firearm ownership. This article offers an overview of the key updates in Wisconsin’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Concealed Carry Licensing
 
@@ -93,7 +98,14 @@ Over the past ten years, Wisconsin’s gun laws have undergone significant chang
   * Further exploration of ways to improve the reporting and evaluation of mental health records in relation to firearm background checks.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2023 — Enhanced School Safety Measures
 
@@ -129,5 +141,10 @@ The most notable key piece of legislation that Wisconsin employs is that conceal
 
 The open carry of a weapon is legal. The open carry of a weapon while transporting is allowed, as long as the weapon is not loaded and secured in a case.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 

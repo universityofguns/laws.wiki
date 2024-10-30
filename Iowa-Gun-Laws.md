@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 As the national debate regarding gun control and the rights of gun owners shows no signs of cooling down, states must strike their own balance in their gun laws and regulations. State legislators often seek to respond to incidences of gun violence but must assess what role the law can play to improve gun safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal and State Regulation
 
@@ -58,7 +63,14 @@ In 2022, Iowans passed a state constitutional amendment stating:
 
 “The right of the people to keep and bear arms shall not be infringed. The sovereign state of Iowa affirms and recognizes this right to be a fundamental individual right. Any and all restrictions of this right shall be subject to strict scrutiny.”
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Permitting Process
 

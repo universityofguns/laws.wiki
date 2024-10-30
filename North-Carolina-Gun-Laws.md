@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control remains a highly debated topic, whether at the state legislature or in Congress. The Second Amendment to the U.S. Constitution, along with most state constitutions, protects the right of citizens to own and bear arms. However, gun violence challenges both state and federal governments to find practical ways to address public safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -70,7 +75,14 @@ The following details the main provisions of North Carolina’s gun control laws
   * **Weapons at parades and demonstrations** — Section 14–277.2
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### Illegal Arms
 

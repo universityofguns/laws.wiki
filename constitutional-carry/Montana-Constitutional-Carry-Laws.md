@@ -18,7 +18,12 @@ In 2023, the Gun Violence Archive reported 656 mass shootings in America, defini
 
 The Second Amendment of the U.S. Constitution provides a check on both state and federal gun laws. Recent decisions by the U.S. Supreme Court support an individual’s right to possess firearms for self-defense and other purposes. Still, the right to own guns is not absolute and remains subject to reasonable regulations consistent with U.S. history and tradition.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Regulations
 
@@ -53,7 +58,14 @@ While Montana allows both concealed and open carry of firearms in public, there 
   * Universities and college campuses as determined by the board of regents, as per the 2022 Montana Supreme Court case Board of Regents of High Education v. Knudsen
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Overview of Montana Gun Control Laws
 

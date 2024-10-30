@@ -18,7 +18,12 @@ Gun regulations appear in both state and federal law. The federal government set
 
 States can also set licensing requirements. Some states ban certain deadly weapons in response to gun violence. Others set laws to promote gun safety, often to reduce access to guns by minors.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Missouri Gun Control Laws at a Glance
 
@@ -94,7 +99,14 @@ Missouri Statutes, Title XXXVIII, Crimes and Punishment, Chapter 571, Weapons Of
   * Issuance of lifetime or extended permit — Section 571.205
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

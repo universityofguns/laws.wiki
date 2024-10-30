@@ -24,7 +24,12 @@ Open carry is legal in Arizona for any person who is at least 18 years old and w
 
 Anyone at least 21 years old who can legally possess a firearm may carry a concealed firearm without a permit. Arizona Concealed Weapons Permits (CWP) are issued to residents and non-residents at least 21 years old or 19 for active military and veterans and require a state-approved firearms training course, although there are training exemptions that may apply to law enforcement and members of the military. Since Arizona has permitless carry, any person 21 years of age and older who can legally possess a firearm may carry a concealed firearm without a license or permit.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Use of Force
 
@@ -48,7 +53,14 @@ A person is justified in using physical force when and to the extent that a reas
 
 A person is justified in threatening or using both physical force and deadly physical force if and to the extent the person reasonably believes the force is immediately necessary to prevent a number of violent felonies, including murder and sexual assault.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Self-Defense
 
@@ -226,7 +238,13 @@ No definition of brandishing was found in Arizona law. However, a person commits
 
 Yes.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Handgun Purchase & Possession
 
@@ -638,7 +656,7 @@ I can legally carry a concealed firearm in Arizona, but can I wear a COVID-19 pr
 
 * * *
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 
 * * *
 

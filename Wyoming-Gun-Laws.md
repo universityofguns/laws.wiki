@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Every state has its own gun control laws that regulate the purchase and use of firearms. As a state known as the Cowboy State, Wyoming has relatively lenient gun control laws. Wyoming law does not require a license, permit, or registration to buy or own a firearm. The state sets the minimum age to buy a long gun (rifle or shotgun) at 18 and the minimum age to buy a handgun (pistol or revolver) at 21.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Permitless Carry Law
 
@@ -101,7 +106,14 @@ Wyoming does not require a person to have a license to own a gun.
 
 Wyoming issues concealed carry permits but does not require them for a Wyoming resident or lawful U.S. citizen to carry a concealed firearm. If a resident is eligible for a permit, they may carry a concealed firearm without a permit. Permits are still available for residents who wish to carry a concealed firearm in states that recognize Wyoming permits.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Open Carry
 

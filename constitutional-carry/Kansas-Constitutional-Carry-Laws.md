@@ -18,7 +18,12 @@ Kansas’s approach to gun control reflects a commitment to minimal restrictions
 
 The right to bear arms is protected by the U.S. Constitution’s Second Amendment and various state constitutions. Recent U.S. Supreme Court decisions affirm this right for self-defense and lawful purposes, subjecting gun laws to greater scrutiny. Federal regulations govern interstate commerce in firearms, require registration of certain weapons, and prohibit firearm possession by specific individuals, including felons and those with domestic violence convictions. The National Instant Criminal Background Check System (NICS) assists in enforcing these prohibitions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Kansas Gun Laws Overview
 
@@ -98,7 +103,14 @@ No license is required to purchase or own a firearm in Kansas.
 
 Kansas is a permitless carry state. Any law-abiding citizen (21 or older) not prohibited from possessing firearms can carry a concealed handgun without a permit. However, permits are available for those who need them for reciprocity with other states.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Open Carry
 

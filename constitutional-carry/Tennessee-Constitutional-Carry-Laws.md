@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 The Second Amendment of the U.S. Constitution guarantees the right of U.S. citizens to own firearms, but individual states have the authority to establish regulations governing the purchase and carrying of guns. Tennessee’s gun control laws are relatively moderate compared to some states, incorporating background checks for gun purchases from licensed dealers and several other specified restrictions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Tennessee Gun Control Laws Overview
 
@@ -41,7 +46,14 @@ The Second Amendment of the U.S. Constitution guarantees the right of U.S. citiz
 
 **Open Carry Allowed?** Open carry is legal for individuals aged 21 and older or aged 18 to 20 who are in the U.S. armed forces or honorably discharged.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Eligibility for a Concealed Carry License
 

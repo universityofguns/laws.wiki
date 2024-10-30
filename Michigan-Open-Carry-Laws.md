@@ -16,7 +16,12 @@ Laws regulating the purchase, possession, use, and carrying of firearms vary fro
 
 State legislators may respond to these matters with stricter gun regulations in some states. However, they often try to balance public safety with the rights of law-abiding gun owners. Michigan gun laws reflect that struggle. In terms of gun control, the state falls somewhere in the middle of the pack.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -59,7 +64,14 @@ It should be noted that there are often exemptions for law enforcement officers,
 
 In 2020, issues related to security at the Michigan State Capitol in Lansing arose after armed protesters arrived in the building opposing the extension of state lockdown orders related to the COVID-19 pandemic. In 2023, the Michigan State Capitol Commission adopted a no-weapons policy within the Capitol building. Exceptions to the policy are severely limited.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Overview of Michigan Gun Control Laws
 

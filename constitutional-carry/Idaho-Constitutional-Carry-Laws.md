@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 The ongoing national debate on gun control remains contentious, with arguments centered around the Second Amendment’s right to bear arms versus concerns for public safety amidst widespread firearm use in criminal incidents.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### U.S. Supreme Court’s Role
 
@@ -48,7 +53,14 @@ Idaho maintains state preemption, ensuring uniform firearm regulations across mu
 
 This overview highlights Idaho’s approach to firearm legislation, balancing individual rights with public safety concerns through comprehensive state and federal regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Idaho Firearm Statutes Overview
 

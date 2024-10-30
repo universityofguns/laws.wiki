@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the last decade, Wisconsin’s gun laws have experienced substantial changes, reflecting the state’s dedication to preserving Second Amendment rights while addressing evolving perspectives on public safety. From background checks to concealed carry regulations, these developments underscore Wisconsin’s commitment to responsible firearm ownership. This article provides an overview of the key updates in Wisconsin’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Milestones (2013–2023)
 
@@ -54,7 +59,14 @@ Enactment of laws implementing a mandatory waiting period for firearm purchases 
 
 Exploration of implementing “red flag” laws allowing temporary firearm removal for individuals posing risks.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2022 — Firearm Storage and Child Access Prevention Laws
 

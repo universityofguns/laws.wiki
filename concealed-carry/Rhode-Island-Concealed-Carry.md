@@ -20,7 +20,12 @@ Under state law:
   * The attorney general may issue licenses to individuals aged 21 or older who demonstrate a specific need and prove their ability to handle a handgun. This license may be issued to undocumented individuals as well.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Handgun Purchase and Background Checks
 
@@ -52,7 +57,14 @@ Rhode Island follows the Castle Doctrine:
 
 These laws afford individuals legal protections when using force in self-defense within their homes or places of lawful occupancy.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -96,7 +108,13 @@ Is open carry permitted in Rhode Island? Yes, with a RI LCCW issued by the attor
 
 Does Rhode Island have ammunition restrictions? Yes. Armor-piercing ammunition is prohibited. [R.I. Gen. Laws § 11–47–20.1]
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -644,7 +662,7 @@ Step 7: You will receive notification by mail regarding approval or denial of yo
   * Yes. No person shall obstruct or interfere with the lawful taking of wildlife by another person at the location where the activity is taking place with intent to prevent the lawful taking.
 
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 
 * * *
 

@@ -16,7 +16,12 @@ State gun laws are usually more comprehensive than federal law. Still, state law
 
 Oregon does not ban assault weapons. The open carry of firearms is legal, but some restrictions are in sensitive locations and safety concerns in larger cities. The state requires a concealed carry permit for handguns.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 In 2022, Oregon voters narrowly passed Measure 114, a gun safety law. This ballot measure included a ban on high-capacity magazines and the creation of a firearm purchase permit. The new law has faced legal challenges in state and federal courts.
 
@@ -93,7 +98,14 @@ No. A license is not required to own a gun in Oregon.
 
 Yes. Oregon requires a concealed handgun license (CHL) to carry a concealed firearm away from the home or place of business.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Open Carry Allowed?
 

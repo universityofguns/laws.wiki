@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Montana’s gun laws have seen notable changes, reflecting the state’s commitment to upholding Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Montana’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Law Enhancement** : Montana enacts legislation to streamline the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Background Checks for Private Sales** : Legislation is introduced to require background checks for private firearm sales at gun shows, promoting responsible transfers and closing potential loopholes.
@@ -27,7 +32,14 @@ Over the past ten years, Montana’s gun laws have seen notable changes, reflect
   * **2021 — Firearm Training Requirements for Concealed Carry** : Proposed legislation aims to enhance firearm training requirements for concealed carry permit applicants, emphasizing responsible gun ownership and firearm handling skills.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2022 — School Safety Legislation** : Montana explores legislation to enhance school safety by permitting certain school staff to carry concealed firearms on school grounds, subject to proper training.
   * **2022 — Enhanced Background Checks for All Firearm Sales** : Montana considers potential regulations to require background checks for all firearm sales, including private transactions.

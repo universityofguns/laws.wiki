@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Colorado, known for its breathtaking landscapes and outdoor activities, has a comprehensive set of gun laws and regulations aimed at balancing individual rights with public safety. This article explores Colorado’s gun laws and regulations, drawing from government resources to provide a thorough understanding of the state’s stance on firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### The Second Amendment and the Right to Bear Arms
 
@@ -60,7 +65,14 @@ Colorado has no specific laws regarding firearm storage in private homes. Howeve
 
 It is illegal to sell or transfer a handgun to anyone under 18 and a long gun (shotgun or rifle) to anyone under 18 without the consent of their parent or legal guardian. Federal law prohibits licensed dealers from selling handguns to individuals under 21.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Stand Your Ground Laws
 

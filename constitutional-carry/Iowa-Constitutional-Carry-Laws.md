@@ -18,7 +18,12 @@ Iowa’s approach to gun control reflects a balancing act between Second Amendme
 
 The federal Gun Control Act of 1968 establishes baseline regulations, including background checks via the National Instant Criminal Background Check System (NICS) and prohibitions on firearm possession by certain individuals.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Iowa Gun Laws
 
@@ -63,7 +68,14 @@ Iowa aligns its firearm regulations with federal standards, prohibiting possessi
 
 Iowa’s gun control laws reflect a blend of federal mandates and state-specific regulations aimed at safeguarding public safety while respecting constitutional rights. The state continues to adapt its policies in response to legal developments and societal needs.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Overview of Iowa Gun Control Laws
 

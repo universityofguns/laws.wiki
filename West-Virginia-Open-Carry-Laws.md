@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, West Virginia’s gun laws have seen significant changes, reflecting the state’s dedication to upholding Second Amendment rights while addressing evolving perspectives on public safety. From background checks to concealed carry regulations, these developments underscore West Virginia’s commitment to responsible firearm ownership. This article provides an overview of the key updates in West Virginia’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Milestones (2013–2023)
 
@@ -58,7 +63,14 @@ Strengthened regulation and oversight of firearm dealers to ensure responsible s
 
 Exploration of potential legislation implementing a mandatory waiting period for firearm purchases.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2022 — Enhanced Training for Concealed Carry
 

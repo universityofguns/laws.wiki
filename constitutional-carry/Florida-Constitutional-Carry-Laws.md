@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 While most gun regulations are state-level, federal laws apply nationwide, licensing gun dealers and restricting ownership of certain weapons like machine guns, sawed-off shotguns, and silencers. Federal law also prohibits firearm possession by certain individuals, such as convicted felons and drug users.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Florida Gun Control Laws
 
@@ -111,7 +116,14 @@ Possession of the following is illegal unless compliant with federal law:
   * Bump-fire stocks
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

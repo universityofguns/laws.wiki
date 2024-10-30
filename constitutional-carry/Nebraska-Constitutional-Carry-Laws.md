@@ -16,7 +16,12 @@ Federal and state gun laws regulate the sale, purchase, possession, and use of f
 
 Nebraska gun control laws are less restrictive compared to many other states. The state has enacted more restrictions on handguns than on rifles and shotguns.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Second Amendment and Supreme Court Decision
 
@@ -47,7 +52,14 @@ In Nebraska, anyone 21 years or older who is not otherwise prohibited can carry 
 
 Nebraska has also passed a law that preempts local regulations of firearms that are inconsistent with state law. As a result, stricter gun ordinances and regulations in Omaha and Lincoln, the state’s two largest cities, are currently facing challenges in the courts.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Background Checks and Self-Defense Laws
 

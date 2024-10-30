@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 State laws that control and regulate firearms can vary greatly. Legislators must respond to constituent concerns about gun violence and gun rights. The response in Kansas reflects a strong desire to infringe on the right to bear arms minimally. In contrast, neighboring Colorado imposes more restrictions on firearms to protect the public. Each state must strike a balance of competing interests.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 The right to bear arms appears in the U.S. Constitution’s Second Amendment and several state constitutions. In recent years, the U.S. Supreme Court has affirmed that it is an individual right to arm oneself for self-defense and other lawful purposes. As a result, gun law and regulation challenges gain greater court scrutiny.
 
@@ -72,7 +77,14 @@ Guns that Kansas bans include:
   * Defaced firearms
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, Montana’s gun laws have undergone significant changes, reflecting the state’s commitment to upholding Second Amendment rights while adapting to evolving views on firearm ownership and public safety. From concealed carry to background checks, these reforms aim to balance individual rights with community security. Here’s an in-depth look at the key legislative changes from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Key Legislative Changes (2013–2023)
 
@@ -50,7 +55,14 @@ The state tightens background check processes for concealed carry permit applica
 
 Regulations requiring the reporting of lost or stolen firearms to law enforcement are implemented to prevent diversion to illegal markets.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2021 — Firearm Training Requirements for Concealed Carry
 

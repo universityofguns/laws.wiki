@@ -20,7 +20,12 @@ Delaware operates under a may-issue system for concealed weapons licenses, issue
   * Private-party transfers necessitate a background check by a licensed dealer, with exemptions for transfers to individuals possessing a valid Delaware Concealed Deadly Weapon License (CDWL).
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Open and Concealed Carry Laws
 
@@ -51,7 +56,14 @@ Delaware operates under a may-issue system for concealed weapons licenses, issue
 
 [Del. Code Ann. tit. 11, § 464, 465 and 466]
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Delaware Gun Laws at a Glance
 
@@ -556,5 +568,5 @@ Open carry of any legal knife is allowed without a license. Concealed carry of f
 
 * * *
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 

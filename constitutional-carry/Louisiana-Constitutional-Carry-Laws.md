@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Louisiana’s gun control laws are among the least restrictive in the U.S. There is no requirement for a license or permit to own a firearm, and no state restrictions on assault weapons or large-capacity magazines.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Universal Background Checks
 
@@ -70,7 +75,14 @@ Louisiana law includes a preemption statute that generally prevents cities like 
   * **Title 40, Section 1792** : Possession of unidentifiable firearm; particular penalties; identification of source of firearm
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

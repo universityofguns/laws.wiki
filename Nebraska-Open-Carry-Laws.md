@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Federal and state gun laws in the United States cover a wide range of aspects concerning the sale, purchase, possession, and use of firearms. While federal laws change infrequently, state laws can vary significantly and are subject to more frequent updates. These laws often dictate who can purchase firearms, establish procedures for background checks and waiting periods, and define the legality of concealed and open carry.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Constitutional Context
 
@@ -24,7 +29,14 @@ The Second Amendment to the U.S. Constitution guarantees citizens the right to b
 
 Following the Bruen decision, state and local governments across the country, including Nebraska, have been prompted to consider constitutional carry laws. These laws allow individuals to carry firearms in public without a permit, whether concealed or openly carried, for self-defense purposes.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Carry Laws in Nebraska
 

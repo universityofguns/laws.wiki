@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, New Hampshire’s gun laws have seen noteworthy changes, reflecting the state’s commitment to responsible firearm ownership while addressing evolving perspectives on public safety. From concealed carry to background checks, these developments aim to strike a balance between Second Amendment rights and community security. This article provides a comprehensive overview of the key advancements in New Hampshire’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Permit Reform** : New Hampshire enacts legislation to streamline the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Background Checks for Commercial Sales** : Legislation requires background checks for all commercial firearm sales, ensuring responsible transfers and preventing potential loopholes.
@@ -27,7 +32,14 @@ Over the past ten years, New Hampshire’s gun laws have seen noteworthy changes
   * **2021 — Mental Health Crisis Intervention Orders** : New Hampshire enacts legislation allowing family members and law enforcement to petition for temporary firearm removal from individuals in mental health crisis.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2022 — Enhanced Background Checks for All Firearm Sales** : New Hampshire explores potential regulations to require background checks for all firearm sales, including private transactions.
   * **2022 — School Safety Legislation** : New Hampshire considers legislation to enhance school safety by permitting certain school staff to carry concealed firearms on school grounds, subject to proper training.

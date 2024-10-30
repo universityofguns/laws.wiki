@@ -16,7 +16,12 @@ New York has some of the strictest gun control laws in the United States, partic
 
 In June 2022, the U.S. Supreme Court struck down most of New York’s restrictions on carrying handguns in public in the case of New York State Rifle and Pistol Association v. Bruen.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 In response, New York swiftly passed the Concealed Carry Improvement Act in July 2022 to impose new restrictions. However, a federal district court temporarily blocked the law in October 2022. Shortly thereafter, a federal appeals court granted emergency relief to New York, allowing the Concealed Carry Improvement Act to take effect and remanding the case to the district court for further review.
 
@@ -33,7 +38,14 @@ In response, New York swiftly passed the Concealed Carry Improvement Act in July
 
 **Waiting Period:** There is no waiting period to purchase a gun in New York, but a license is required to purchase a handgun.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 **Who May Not Own:** A firearm license is necessary to possess handguns in New York, and certain individuals are prohibited from owning long guns, including those convicted of serious offenses or deemed unfit by medical authorities.
 

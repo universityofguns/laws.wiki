@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the last ten years, Idaho’s gun laws have undergone notable changes that reflect the state’s commitment to protecting Second Amendment rights and promoting responsible firearm ownership. From concealed carry to background checks, these developments have aimed to balance individual freedoms with community safety. This article offers an in-depth overview of the key advancements in Idaho’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Enhancement of Concealed Carry Laws
 
@@ -56,7 +61,14 @@ Idaho introduces measures to enhance background checks for concealed carry permi
 
 The state considers potential regulations on open carry, sparking discussions on the balance between personal rights and public safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — Enhanced Mental Health Reporting
 

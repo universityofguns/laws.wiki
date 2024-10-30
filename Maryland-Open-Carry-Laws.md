@@ -16,7 +16,12 @@ Gun control laws in the U.S. remain highly controversial due to increases in gun
 
 Each state’s gun laws vary, reflecting specific local concerns and political climates. Maryland has more restrictive gun laws than many other states, including an assault weapons ban passed in 2013 following the Sandy Hook Elementary School shooting in Connecticut.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Maryland Gun Control Laws
 
@@ -71,7 +76,14 @@ Maryland’s gun control laws are outlined in the following statutes:
   * Section 4–402: Possession of machine gun
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **Maryland Code, Public Safety, Title 5, Sections 5–101 through 5–805**
   * Section 5–106: Dealer’s license

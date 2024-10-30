@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Hawaii boasted the second-lowest gun death rate in the U.S. in 2021, attributed to stringent gun control laws aimed at reducing firearm-related fatalities.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Evolution of Concealed Carry Laws
 
@@ -52,7 +57,14 @@ Under Hawaii’s updated law, carrying firearms is restricted in various public 
 
 Parts of Hawaii’s new firearm legislation, particularly location restrictions, faced legal opposition. A federal court issued a temporary restraining order pending appeal, reflecting ongoing judicial scrutiny.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Assault Weapons and Ghost Guns Ban
 

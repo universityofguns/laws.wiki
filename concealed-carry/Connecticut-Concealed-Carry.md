@@ -18,7 +18,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Connecticut operates as a may-issue state, where local law enforcement has discretion in granting handgun carry permits based on a “suitability clause”. This clause applies to both new permit issuance and revocations. Obtaining a permit involves a two-step process: first, applying for a temporary permit locally, and then submitting another application at the state level through the Department of Emergency Services and Public Protection (DESPP).
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Handgun Purchase Requirements
 
@@ -44,7 +49,14 @@ Persons in control of premises can use reasonable physical force to prevent or s
 
 [Conn. Gen. Stat. Ann §§ 53a-19, 53a-20 & 53a-21]
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Self-Defense
 
@@ -107,7 +119,13 @@ Connecticut incorporates the Castle Doctrine, which allows individuals to use ph
   * _Does Connecticut have magazine capacity restrictions for handguns?_ No more than 10 rounds. There are restrictions on “large capacity magazines” with some exceptions and a grandfather provision for magazines possessed before January 1, 2014.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Carry Locations
 

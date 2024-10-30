@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Tennessee has undergone significant changes in its gun laws over the past decade, reflecting a commitment to Second Amendment rights alongside efforts to enhance public safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Milestones (2013–2023)
 
@@ -38,7 +43,14 @@ Improved reporting of mental health records to the National Instant Criminal Bac
 
 Explored legislation to allow individuals with valid handgun carry permits to carry firearms on college campuses.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2018 — Firearm Storage and Child Access Prevention Laws
 

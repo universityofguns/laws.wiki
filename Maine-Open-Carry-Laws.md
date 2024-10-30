@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Maine’s approach to gun rights reflects a blend of constitutional protections and evolving legislative measures aimed at balancing public safety concerns. Here’s an in-depth look at Maine’s open carry laws and related regulations:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Constitutional and Legal Framework
 
@@ -32,7 +37,14 @@ Federal laws such as the National Firearms Act of 1934 and the Gun Control Act o
 
 Maine’s gun laws cater predominantly to its rural landscape, emphasizing safety in hunting and recreational shooting activities. Calls for universal background checks and restrictions on assault weapons continue to shape legislative discussions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Permitless Carry and Concealed Carry Laws
 

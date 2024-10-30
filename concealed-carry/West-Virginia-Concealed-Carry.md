@@ -18,7 +18,12 @@ West Virginia operates as a shall-issue state for concealed weapons licenses, is
 
 No permit, background check, waiting period, or firearms registration is required when buying a handgun from a private individual in West Virginia.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Permitless Carry
 
@@ -48,7 +53,14 @@ Residents within a home or residence may use reasonable and proportionate force,
 
 Using reasonable and proportionate force as outlined provides full defense against civil action by an intruder or attacker.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -109,7 +121,13 @@ Using reasonable and proportionate force as outlined provides full defense again
   * Is it legal to buy or use chemical spray/pepper spray in West Virginia? Yes. There is no statute prohibiting the purchase or use of pepper spray in West Virginia.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -689,7 +707,7 @@ Proof of actual live firing of ammunition by the applicant is required to satisf
   * This law protects individuals participating in these activities from interference.
 
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 
 * * *
 

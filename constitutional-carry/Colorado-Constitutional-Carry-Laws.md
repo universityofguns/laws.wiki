@@ -16,7 +16,12 @@ Recent measures by the Colorado legislature are seen by gun control advocates as
 
 Understanding Colorado’s gun laws can be challenging due to the mix of state and federal statutes. Gun owners must navigate these laws to comprehend their rights and ensure compliance. New prohibitions and regulations often face legal challenges; for instance, all three laws passed in 2023 are currently contested by gun rights advocates.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 In 2008, the U.S. Supreme Court ruled in District of Columbia v. Heller that the Second Amendment protects an individual’s right to own guns for self-defense at home. In 2022, in New York State Rifle and Pistol Association v. Bruen, the Court affirmed the right to carry guns in public for self-defense. This means gun control legislation is heavily scrutinized by lawmakers and courts.
 
@@ -65,7 +70,14 @@ Defaced firearms are also illegal, defined as guns with serial numbers or identi
 
 There is a three-day waiting period to purchase a firearm in Colorado.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Who May Not Own
 

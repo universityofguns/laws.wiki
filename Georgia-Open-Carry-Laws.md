@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Georgia’s gun laws have experienced significant changes, reflecting the state’s commitment to maintaining Second Amendment rights while addressing public safety concerns. From concealed carry to background checks, these developments have aimed to strike a balance between responsible firearm ownership and community well-being. This article provides a comprehensive overview of the key advancements in Georgia’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Expansion of Concealed Carry Laws
 
@@ -52,7 +57,14 @@ After the Ahmaud Arbery case, Georgia revises its citizen’s arrest law, addres
 
 Georgia revisits its “Stand Your Ground” law, clarifying self-defense rights and immunity from prosecution when using deadly force in certain situations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — Background Checks for Private Sales
 

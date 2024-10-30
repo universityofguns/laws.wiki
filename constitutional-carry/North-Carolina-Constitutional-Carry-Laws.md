@@ -16,7 +16,12 @@ The topic of gun control remains contentious, whether at the state legislature o
 
 North Carolina’s gun control laws aim to balance the rights of gun owners with the state’s obligation to protect its residents. To some observers, North Carolina’s laws are perceived as permissive. The state does not impose regulations on or restrict access to assault weapons. In 2023, North Carolina repealed its pistol purchase permit law.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -42,7 +47,14 @@ North Carolina issues concealed carry permits (CHP) for those wishing to carry a
 
 Whether or not you have a CHP, it is illegal to consume alcohol or be under the influence of drugs while carrying a firearm. Certain locations, such as schools, courthouses, and places where alcohol is sold and consumed, are off-limits for firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Overview of North Carolina Gun Control Laws
 

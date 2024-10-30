@@ -18,7 +18,12 @@ Pennsylvania’s approach to gun regulation reflects a balancing act between ens
 
 Despite frequent proposals, new federal gun laws are rare due to political gridlock. Federal regulations control licensing for firearms dealers and restrict ownership of certain weapons, including machine guns and bump stocks.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Pennsylvania’s Legislative Landscape
 
@@ -32,7 +37,14 @@ All handgun purchases in Pennsylvania require a completed application and backgr
 
 Pennsylvania does not mandate a waiting period for gun purchases and does not have an assault weapons ban. Certain individuals are prohibited from firearm possession, and it is illegal to provide firearms to minors or prohibited persons.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### License to Carry Firearms (LTC)
 

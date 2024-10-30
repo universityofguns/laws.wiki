@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Oregon’s approach to gun regulation reflects a complex balance between gun rights and public safety concerns, shaped by both state and federal laws.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal and State Dynamics
 
@@ -32,7 +37,14 @@ In Oregon, open carry of firearms is generally permitted, but restrictions apply
 
 In 2022, Oregon voters narrowly approved Measure 114, which introduced a ban on high-capacity magazines and mandated firearm purchase permits. This measure has faced legal challenges in state and federal courts.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Handgun License (CHL)
 

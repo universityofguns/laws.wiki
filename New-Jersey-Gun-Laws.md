@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control remains a hotly debated topic throughout the country. While the federal government has limited control over the ownership and use of firearms, state gun control laws vary between the individual states. New Jersey gun control laws are some of the strictest in the U.S., reflecting substantial consensus between members of the state legislature and the governor’s office in recent years.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Gun Violence and Public Safety
 
@@ -134,7 +139,14 @@ In general, the following firearms and accessories are prohibited in New Jersey 
   * Stun guns
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

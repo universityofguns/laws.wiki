@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 While some firearms regulations originate from federal mandates, the responsibility for enacting and enforcing gun control laws primarily falls on individual states. These laws often vary significantly from state to state, reflecting local customs and attitudes toward firearms. Requirements for purchasing and carrying guns can range widely, with some states imposing strict permitting processes and waiting periods, while others maintain fewer restrictions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Gun Control Laws in Oregon: Overview
 
@@ -50,7 +55,14 @@ Oregon law prohibits the possession of:
 
 There is no waiting period for purchasing a gun in Oregon.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Prohibited Ownership
 

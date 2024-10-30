@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Maryland’s gun laws have undergone significant changes, reflecting the state’s commitment to responsible firearm ownership and public safety. From background checks to assault weapon bans, these developments aim to strike a balance between Second Amendment rights and community security. This article provides a comprehensive overview of the key advancements in Maryland’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Firearm Purchase Background Checks** : Maryland enacts laws requiring background checks for all firearm purchases, including private sales and transactions at gun shows.
   * **2014 — Enhanced Reporting of Mental Health Records** : Maryland improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
@@ -25,7 +30,14 @@ Over the past ten years, Maryland’s gun laws have undergone significant change
   * **2017 — Enhanced Penalties for Gun Crimes** : Legislation is introduced to enforce stricter penalties for individuals convicted of gun-related crimes, aiming to deter illegal firearm use.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2018 — Enhanced Firearm Storage Requirements** : Maryland introduces regulations mandating safe firearm storage to prevent unauthorized access, particularly in households with minors.
   * **2019 — Enhanced Background Checks for Concealed Carry** : The state tightens the background check process for concealed carry permit applicants, focusing on mental health history and criminal records.

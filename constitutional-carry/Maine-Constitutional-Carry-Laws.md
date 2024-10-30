@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 The Second Amendment of the U.S. Constitution guarantees the right to bear arms. Maine’s constitution echoes this, stating that “every citizen has a right to keep and bear arms, and this right shall never be questioned.” However, this right is not without limitations, balancing public safety and gun ownership rights.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Recent Events and Legislative Response
 
@@ -78,7 +83,14 @@ While Maine does not require a firearm permit, dealers must provide a firearm sa
   * **Title 25, Section 2012** : Sale of firearms to include safety brochure
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

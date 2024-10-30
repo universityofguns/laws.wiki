@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Michigan’s gun laws have experienced significant changes, reflecting the state’s commitment to responsible firearm ownership while addressing evolving perspectives on public safety. From concealed carry to background checks, these developments aim to strike a balance between Second Amendment rights and community well-being. This article provides a comprehensive overview of the key advancements in Michigan’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Law Expansion** : Michigan enacts legislation to streamline the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Enhanced Mental Health Reporting** : Michigan improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
@@ -26,7 +31,14 @@ Over the past ten years, Michigan’s gun laws have experienced significant chan
   * **2018 — Firearm Purchase Waiting Period Removal** : Michigan eliminates its mandatory waiting period for purchasing firearms, streamlining the process for law-abiding citizens.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2019 — Enhanced Background Checks for Concealed Carry** : The state tightens the background check process for concealed carry permit applicants, focusing on mental health history and criminal records.
   * **2020 — Reporting Lost or Stolen Firearms** : Michigan introduces regulations requiring reporting lost or stolen firearms to law enforcement, aiming to prevent potential diversion to illegal markets.

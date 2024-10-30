@@ -16,7 +16,12 @@ The Second Amendment of the U.S. Constitution gives people the right to bear arm
 
 On Oct. 25, 2023, a mass shooting in Lewiston, Maine, brought renewed attention to the state’s gun laws. A gunman opened fire in a bowling alley and a restaurant, killing 18 people and injuring 13 others. After a two-day chase, authorities found the suspect, an Army reservist, dead from a self-inflicted gunshot wound. This incident has led Maine’s governor to call on the Maine legislature to tighten the state’s gun restrictions, particularly in the areas of background checks and mental health. Whether Maine enacts new legislation in the aftermath of the shooting remains to be seen. Lawmakers often disagree on what changes to firearm laws will help prevent gun violence.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Laws
 
@@ -36,7 +41,14 @@ In 2015, Maine enacted a “permitless carry” law, allowing people 21 years of
 
 Maine enacted a preemption statute that prevents local municipalities from passing firearms regulations in most areas. One exception is that local jurisdictions can regulate the discharge of firearms within their boundaries.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Firearms in Motor Vehicles
 

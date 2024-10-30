@@ -18,7 +18,12 @@ The emergency order came after three child-related gun fatalities occurred in a 
 
 States face a difficult challenge as they try to balance the rights of law-abiding gun owners and the needs of public safety. Finding consensus on gun regulations is difficult in political times where issues can become polarized overnight.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Gun Laws
 
@@ -67,7 +72,14 @@ As in other states, carry laws remain subject to location restrictions. State an
 
 Most of these restricted areas come with exceptions for law enforcement officers. There may be other exceptions based on authorization provided by the owner or controller of the property.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### New Mexico Gun Control Laws
 

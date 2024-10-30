@@ -12,7 +12,12 @@
 
 Colorado, known for its natural beauty and outdoor activities, also has robust laws regarding firearms. This guide provides an in-depth look into Colorado’s gun laws, emphasizing both individual rights and public safety regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### The Second Amendment and the Right to Bear Arms
 
@@ -30,7 +35,14 @@ Colorado mandates background checks for all firearm sales, including private tra
 
 Colorado requires universal background checks for private firearm transfers, closing loopholes and ensuring all buyers undergo scrutiny.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### High-Capacity Magazine Ban
 

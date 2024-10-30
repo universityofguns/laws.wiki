@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Nevada, historically linked to the Old West, has been at the center of debates surrounding gun laws and public safety, particularly following the tragic 2017 Route 91 Harvest Music Festival shooting in Las Vegas. In response, Nevada has enacted various regulations aimed at balancing firearm rights with community safety.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -28,7 +33,14 @@ Nevada defines firearms broadly and requires no permits for ownership or registr
 
 Nevada mandates a concealed carry permit for carrying a concealed firearm. Applicants must meet objective criteria, including age, residency, and passing a criminal background check. Specific locations, such as law enforcement facilities and schools, prohibit concealed carry.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Nevada Gun Laws at a Glance
 

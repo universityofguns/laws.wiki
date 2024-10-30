@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Missouri’s gun laws have undergone significant changes, reflecting the state’s dedication to preserving Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Missouri’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Law Expansion** : Missouri enacts legislation to simplify the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Background Checks for Private Sales** : Legislation is introduced to require background checks for private firearm sales at gun shows, promoting responsible transfers and closing potential loopholes.
@@ -41,7 +46,14 @@ Missouri’s gun laws have evolved significantly over the past decade, reflectin
 
 Missouri gun laws are among the weakest in the country, but this leniency has not led to higher violent crime rates, which can be attributed to the state’s strong culture supporting the right to carry guns. Here is a quick reference chart for licenses, registrations, and permits, dividing handguns and rifles into two groups:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Rifles and Shotguns
 

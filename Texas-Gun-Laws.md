@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 In 2021, the Texas legislature passed a new law approving permitless carry, also known as constitutional carry. Signed by Texas Governor Greg Abbott, this law allows a person who does not have a concealed carry license to carry a gun in public, provided they are not prohibited by state or federal law from possessing a firearm.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Comparison with Other States
 
@@ -121,7 +126,14 @@ Texas prohibits firearm possession under the following circumstances:
 
 There are more legal restrictions for possession of firearms under federal law.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### License Required
 

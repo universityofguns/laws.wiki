@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control remains a controversial topic in the daily news feed. At one end is the right for citizens to bear arms for traditional reasons like self-defense, while at the other is the challenge to public safety when governments appear helpless to end mass shootings throughout the nation. In recent years, there has been little agreement at the federal level on gun laws. In Minnesota and other states, striking a reasonable balance often falls to state legislators and officials.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Law
 
@@ -60,7 +65,14 @@ The law bans possession of a firearm on school property. School property include
 
 Minnesota also has a state preemption law that works to restrict local governments from passing firearm regulations that conflict with state law on the same issue.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Relevant Statutes (Laws)
 

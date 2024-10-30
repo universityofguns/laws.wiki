@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 In the United States, individuals have the constitutional right to keep and bear arms for self-defense, as guaranteed by the Second Amendment of the U.S. Constitution and supported by legal interpretations. Many states, including Utah, also affirm this right in their own constitutions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -46,7 +51,14 @@ Utah’s firearm laws reflect its stance on public safety and the rights of gun 
 
 Utah restricts possession of specific firearms to individuals under 18 years old, including short-barreled rifles, short-barreled shotguns, fully automatic weapons, and firearm attachments.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

@@ -16,7 +16,12 @@ Arizona gun control laws are among the least restrictive in the United States. I
 
 Arizona, like other states, has struggled to prevent mass shootings and gun violence. In 2011, an armed man appeared at a public event at a Tucson area Safeway store parking lot. He shot Gabrielle Giffords, a member of Congress who represented Arizona’s 8th Congressional District, along with 18 others. Six of the victims, including a federal court judge, died from their injuries. Giffords recovered from a gunshot wound to her head after surgery and months of therapy. She later left Congress and founded the Giffords Law Center to Prevent Gun Violence. Although lawmakers spoke out against the assassination attempt and loss of life, it did not lead to changes in Arizona gun laws.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -85,7 +90,14 @@ The following persons can’t own or possess a firearm:
   * Minors (under 18 years old) — exceptions apply when accompanied by a parent, guardian, or grandparent or when engaged in certain activities such as hunting
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### License Required?
 

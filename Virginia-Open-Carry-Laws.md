@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Virginia’s gun laws have undergone significant changes over the past decade, reflecting the state’s efforts to balance Second Amendment rights with evolving concerns about public safety. From background checks to concealed carry, these developments underscore Virginia’s commitment to responsible firearm ownership. This article provides an overview of the key updates in Virginia’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Legislative Milestones (2013–2023)
 
@@ -46,7 +51,14 @@ Enactment of laws prohibiting the possession, sale, or transfer of bump stocks, 
 
 Exploration of potential legislation requiring background checks for all firearm sales, including private transactions.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### 2020 — Enhanced Reporting on Lost or Stolen Firearms
 

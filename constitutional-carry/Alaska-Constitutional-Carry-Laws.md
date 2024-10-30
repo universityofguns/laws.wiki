@@ -16,7 +16,12 @@ Gun control is a contentious issue in the United States, with debates often cent
 
 In 2022, the Bipartisan Safer Communities Act was signed into law. This was the first significant federal gun control legislation since 1994. The act expanded background checks for firearm purchases by individuals under 21, created federal crimes for gun trafficking and straw purchases, required certain private sellers to obtain a federal firearms license, and provided funding for state mental health programs and red flag laws. Senator Lisa Murkowski of Alaska was instrumental in supporting this legislation.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Alaska Gun Control Laws
 
@@ -38,7 +43,14 @@ Although federal laws regulate gun purchases and ownership, most gun control law
 
 While Alaska residents do not need a permit to carry a concealed firearm, many opt for a permit to ensure reciprocity with other states. The Alaska Department of Public Safety oversees the concealed handgun permit process. Alaska is a “shall issue” state, meaning permits are issued if applicants meet the legal requirements. When interacting with law enforcement, individuals carrying firearms must notify officers and allow them to secure the weapon during the encounter.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Minimum Age and Firearm Possession
 

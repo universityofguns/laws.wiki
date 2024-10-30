@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Massachusetts’ gun laws have undergone significant changes, reflecting the state’s commitment to responsible firearm ownership and public safety. From background checks to firearm storage, these developments aim to strike a balance between Second Amendment rights and community security. This article provides a comprehensive overview of the key advancements in Massachusetts’ gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Firearm Purchase Background Checks** : Massachusetts enacts stringent laws requiring background checks for all firearm purchases, including private sales and transactions at gun shows.
   * **2014 — Enhanced Reporting of Mental Health Records** : Massachusetts improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
@@ -27,7 +32,14 @@ Over the past ten years, Massachusetts’ gun laws have undergone significant ch
   * **2019 — Enhanced Background Checks for All Firearm Transfers** : The state further tightens the background check process for all firearm transfers, ensuring comprehensive scrutiny of potential buyers.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2020 — Firearm Purchase Waiting Period Extension** : Massachusetts extends the mandatory waiting period for firearm purchases, providing additional time for background checks and evaluations.
   * **2021 — Enhanced Penalties for Gun Crimes** : Legislation is introduced to impose stricter penalties for individuals convicted of gun-related crimes, aiming to deter illegal firearm use.

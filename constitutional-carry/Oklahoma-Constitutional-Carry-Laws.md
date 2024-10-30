@@ -20,7 +20,12 @@ The enforcement of federal laws is carried out by agencies like the Federal Bure
 
 Each state also sets its own regulations on purchasing and using firearms under its jurisdiction. These laws must align with the Second Amendment of the U.S. Constitution, safeguarding the right to bear arms for lawful purposes.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Oklahoma Gun Laws Overview
 
@@ -105,7 +110,14 @@ In Oklahoma, possessing a firearm is illegal if a person:
 
 No license is required to own or purchase a firearm in Oklahoma.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Carry License Required
 

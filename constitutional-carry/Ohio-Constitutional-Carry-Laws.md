@@ -16,7 +16,12 @@ Federal and state gun control laws impose restrictions on the purchase, use, and
 
 Given the limited gun control legislation from a divided Congress, state legislators face the challenge of balancing concerns about gun violence with the rights of law-abiding gun owners. In Ohio, a majority of lawmakers prioritize gun rights over increased regulation, resulting in fewer restrictions compared to some other states.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 The Second Amendment of the U.S. Constitution plays a crucial role in shaping gun laws. In recent years, the U.S. Supreme Court has affirmed the individual right to own guns for self-defense and other lawful purposes. The court evaluates the constitutionality of laws restricting firearm possession based on historical perspectives regarding gun regulations at the time of the Constitution’s adoption.
 
@@ -28,7 +33,14 @@ Certain individuals are restricted from owning or possessing firearms under Ohio
 
 Ohio does not specify a minimum age for firearm possession, but individuals under 18 cannot purchase firearms, and those under 21 cannot purchase handguns, with exceptions for law enforcement and active-duty military members aged 18 and above.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Ohio Concealed Carry Laws
 

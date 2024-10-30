@@ -16,7 +16,12 @@ As the national debate regarding gun control and the rights of gun owners contin
 
 Although the Second Amendment permits individuals to keep and bear arms, states can outlaw certain weapons and accessories. They can also establish licenses and permits for purchasing firearms and carrying concealed firearms in public.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 The federal Gun Control Act of 1968 (as amended) sets a baseline of federal laws related to interstate commerce in firearms, including licensing and regulation for those who manufacture, produce, and sell guns. Among other things, federal law prohibits the possession or ownership of firearms by persons with felony convictions, misdemeanor domestic violence convictions, impairment due to mental illness, or substance abuse. Federal firearms dealers must conduct background checks on all gun purchases through the National Instant Criminal Background Check System (NICS).
 
@@ -66,7 +71,14 @@ Nonprofessional carry permit applicants must show they have met state-issued tra
 
 While Iowa imposes no waiting period for gun purchases, buyers must be of legal age and not fall under legal prohibitions for possession, such as having a felony conviction. Although Iowa does not ban assault weapons, some firearms remain illegal. For example, in Iowa, machine guns are illegal, with limited exceptions for law enforcement and the military. Possession of firearm suppressors (silencers), short-barreled shotguns, or short-barreled rifles is illegal if not compliant with federal law.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Relevant Statutes (Laws)
 

@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Mississippi’s gun laws have seen notable changes, reflecting the state’s commitment to safeguarding Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to strike a balance between individual rights and community security. This article provides a comprehensive overview of the key advancements in Mississippi’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Enhanced Concealed Carry Law** : Mississippi enacts legislation to simplify the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
   * **2014 — Enhanced Mental Health Reporting** : Mississippi improves the reporting of mental health records to the National Instant Criminal Background Check System (NICS) to prevent firearm access by prohibited individuals.
@@ -32,7 +37,14 @@ Over the past ten years, Mississippi’s gun laws have seen notable changes, ref
   * **2023 — “Stand Your Ground” Law Review** : Mississippi reviews its “Stand Your Ground” law to assess its impact on self-defense rights and community safety.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 Mississippi’s gun laws have evolved significantly over the past decade, reflecting the state’s dedication to responsible firearm ownership and community safety. From concealed carry regulations to discussions on “red flag” laws and the strengthening of self-defense rights, these changes underscore Mississippi’s proactive approach to firearm regulation. As the state continues to shape its laws, it remains vital for stakeholders, policymakers, and citizens to engage in informed discussions that balance individual rights with the security of the community.
 

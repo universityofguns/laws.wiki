@@ -18,7 +18,12 @@ Michigan operates as a shall-issue state, with licenses distributed at the local
 
 Open carry is legal for Michigan residents who are at least 18 years old and can legally possess a firearm, provided the gun is registered in their name. Non-residents must possess a valid concealed carry license from their home state to open or conceal carry in Michigan. Open carry is permitted in more locations than concealed carry, as the restrictions listed in Mich. Comp. Laws § 28.425o apply only to concealed carry.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Concealed Carry in Michigan
 
@@ -42,7 +47,14 @@ An individual not involved in a crime may use deadly force against another perso
   * Imminent sexual assault of themselves or another person.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -101,7 +113,13 @@ An individual not involved in a crime may use deadly force against another perso
 
 It is illegal to use a Taser except under circumstances that justify the legal use of physical force, including self-defense or defending someone else from an attack or sexual assault. Stun guns are illegal in Michigan.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -798,7 +816,7 @@ For questions regarding USCCA Membership, Delta Defense, handgun laws, or the la
 
 * * *
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 
 * * *
 

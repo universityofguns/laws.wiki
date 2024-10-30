@@ -16,7 +16,12 @@ Massachusetts has some of the strictest gun laws in the nation, including extens
 
 While strong gun control laws address public safety concerns, those ineligible to buy or possess guns in Massachusetts may still acquire weapons in states with fewer restrictions. Balancing the constitutional right to bear arms with the need for public safety is a significant challenge for states.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Laws
 
@@ -48,7 +53,14 @@ State lawmakers are working to regulate undetectable “ghost” guns. Both the 
 
 ### Relevant Massachusetts Gun Control Statutes
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Massachusetts General Laws (M.G.L.)
 

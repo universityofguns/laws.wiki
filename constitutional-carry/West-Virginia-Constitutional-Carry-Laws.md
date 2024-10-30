@@ -18,7 +18,12 @@ Understanding firearms law often begins with the Second Amendment of the U.S. Co
 
 However, this right is not absolute. The Court has articulated a historical test for reviewing whether a state or federal gun regulation overly burdens the right to bear arms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -66,7 +71,14 @@ In West Virginia, gun owners must be aware that they may not take a firearm into
 
 One place where firearms may become more common is on college campuses. In July 2024, the state’s new Campus Self-Defense Act will take effect, allowing those with a valid concealed carry license to bring handguns onto public college and university campuses. The law, supported by the National Rifle Association (NRA), was opposed by the presidents of the state’s five major institutions, including West Virginia University and Marshall University.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### West Virginia Gun Laws Overview
 

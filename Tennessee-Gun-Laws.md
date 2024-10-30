@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Tennessee’s gun laws have experienced substantial changes, reflecting the state’s commitment to upholding Second Amendment rights while addressing evolving perspectives on public safety. From concealed carry to background checks, these developments underscore Tennessee’s dedication to responsible firearm ownership. Here is an overview of the key updates in Tennessee’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Enhanced Background Checks for Concealed Carry
 
@@ -65,7 +70,14 @@ Over the past ten years, Tennessee’s gun laws have experienced substantial cha
   * Exploration of potential legislation to require background checks for all firearm sales, including private transactions.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2021 — Enhanced Oversight of Firearms Dealers
 

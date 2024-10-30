@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, California’s gun laws have undergone substantial changes, reflecting the state’s ongoing commitment to implementing comprehensive firearm regulations. From background checks to assault weapon restrictions, these updates aim to strike a balance between Second Amendment rights and public safety. Here’s a comprehensive overview of key developments in California’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Background Checks for Ammunition Purchases
 
@@ -59,7 +64,14 @@ Over the past ten years, California’s gun laws have undergone substantial chan
   * California expands background check requirements to cover private firearm transfers, closing loopholes at gun shows and elsewhere.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2020 — Microstamping Requirement
 

@@ -16,7 +16,12 @@ Both state and federal governments face challenges in addressing crime, includin
 
 In the aftermath of such tragedies, lawmakers in some states reevaluate their gun laws, seeking consensus on measures to prevent future gun crimes. Balancing public safety with the rights of gun owners presents a complex task.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Regulations
 
@@ -40,7 +45,14 @@ In 2024, the state legislature is considering legislation to eliminate this requ
 
 Residents or property owners in South Carolina can apply for a CWP through the South Carolina Law Enforcement Division (SLED). South Carolina operates as a “shall issue” state, obligating authorities to issue a CWP to applicants meeting objective criteria such as age, firearms training, and absence of disqualifying factors. Even with a CWP, individuals must comply with state laws that designate locations where firearms are prohibited.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Key Provisions of South Carolina Gun Control Laws
 

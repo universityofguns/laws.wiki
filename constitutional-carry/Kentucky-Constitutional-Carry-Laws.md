@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Kentucky’s gun control laws are less restrictive compared to many other states, reflecting the state’s commitment to upholding the Second Amendment right to bear arms. This stance is contrasted with states that have more stringent regulations, particularly in response to concerns about mass shootings.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Constitutional and Federal Context
 
@@ -70,7 +75,14 @@ Kentucky has a preemption statute, meaning state law overrides local regulations
   * **KRS Section 527.110** : Unlawfully providing a handgun to a minor
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

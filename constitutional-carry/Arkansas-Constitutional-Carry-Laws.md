@@ -16,7 +16,12 @@ Guns are a hot-button issue in America. State gun laws reflect the vast differen
 
 Gun owners point to the Second Amendment of the U.S. Constitution as the basis for limited regulation of firearms. It protects the right to bear arms. In recent years, the U.S. Supreme Court has called the right to own guns an individual right for self-defense at home and in public. The Court has also stated that gun rights are not absolute. The government may place reasonable restrictions on firearms and their use. The Court requires a historical test for such regulations, asking whether the firearm restriction is consistent with traditional gun regulations in the U.S.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 Federal gun control laws provide for the licensing of gun dealers. They also prohibit certain persons from possessing firearms. This includes convicted felons and users of illegal drugs. Federal law also set up the National Instant Criminal Background Check System (NICS), which assists gun dealers and law enforcement agencies.
 
@@ -87,7 +92,14 @@ The Governor can restore gun rights in certain limited circumstances.
 
 No. You don’t need a license to purchase or own a gun in Arkansas.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Concealed Carry License Required?
 

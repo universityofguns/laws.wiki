@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Gun control laws are a source of heated debate in both federal and state legislatures, where balancing public safety concerns with Second Amendment rights remains a challenge. The U.S. Supreme Court’s 2008 ruling affirmed an individual’s right to possess firearms at home for lawful purposes, and its 2022 decision extended this right to include carrying arms in public, imposing stricter scrutiny on regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal and State Gun Control Laws
 
@@ -38,7 +43,14 @@ Vermont introduced procedures for extreme risk protection orders, allowing court
 
 Vermont strictly prohibits firearm use in locations like courthouses, schools, and hospitals under most circumstances, with penalties for violations ranging from fines to imprisonment based on the offense.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Summary of Vermont Gun Control Laws
 

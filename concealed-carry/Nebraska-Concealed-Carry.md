@@ -22,7 +22,12 @@ Concealed carry is legal for residents with a Nebraska Concealed Handgun Permit 
 
 The minimum age to obtain a CHP is 21 years old. Applicants must complete a firearms training course. Permits are restricted to residents and military personnel and their spouses stationed in Nebraska. The city of Lincoln prohibits the possession of a firearm by anyone convicted of certain misdemeanors within the last 10 years, including stalking, violation of an order of protection, sexual assault, and public indecency. Nebraska recognizes permits issued by states with standards equal to or greater than Nebraska.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Use of Force for Protection of Property
 
@@ -72,7 +77,14 @@ The use of deadly force is not justifiable if:
   * The actor shall not be obliged to retreat from his or her dwelling or place of work unless the person was the initial aggressor or is assailed in the place of work by another person whose place of work the actor knows it to be.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 * * *
 
@@ -116,7 +128,13 @@ No, Nebraska does not have ammunition restrictions.
 
 Yes, on April 25, 2023, Gov. Jim Pillen (R) signed LB 77 into law, making Nebraska the 27th constitutional carry state in the U.S.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Carry Locations
 
@@ -763,7 +781,7 @@ Places off-limits even with a permit/license:
   * Neb. Rev. Stat. § 37–564
 
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 
 * * *
 

@@ -16,7 +16,12 @@ Gun control laws in the United States spark contentious debates nationwide. Whil
 
 Federal laws primarily restrict ownership of fully automatic firearms and impose firearm disabilities on felons, drug users, and those convicted of domestic violence misdemeanors. Purchases from licensed dealers necessitate FBI background checks through the National Instant Criminal Background Check System (NICS).
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### South Dakota Gun Laws Overview
 
@@ -30,7 +35,14 @@ South Dakota adheres to a “shall issue” policy, obligating the government to
 
 Certain locations in South Dakota, such as courthouses, the State Capitol, schools, and specific licensed establishments, prohibit firearm possession, with exceptions for law enforcement and enhanced permit holders. The state offers a school sentinel program, allowing selected school employees to carry firearms for security, following training from the attorney general’s office.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Key South Dakota Gun Control Provisions
 

@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Alabama is known for its robust tradition of gun ownership and has recently made significant changes to its gun laws. These adjustments have impacted various aspects of gun ownership and usage within the state. Here’s an in-depth exploration of Alabama’s evolving gun laws and their implications:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Historical Context
 
@@ -30,7 +35,14 @@ One of the most notable changes is the adoption of a permitless carry law, enact
 
 Opponents have expressed concerns that the law may lead to increased gun-related incidents due to lack of training among permitless carriers.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### Stricter Gun Dealer Regulations
 

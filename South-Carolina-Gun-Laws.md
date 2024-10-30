@@ -16,7 +16,12 @@ Both state and federal governments struggle to respond to crime, including gun v
 
 After such tragedies, legislators in some states review their gun laws and try to reach a consensus on changes that could prevent gun crimes in the future. Striking a balance between public safety and the rights of gun owners can be a challenging task.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 Despite proposals for new legislation, changes to federal law have been few and far between. At the state level, it can depend on the politics of the state. Sometimes compromise may be found on gun safety initiatives but not on larger, more sweeping legislation.
 
@@ -86,7 +91,14 @@ State law also prohibits possession of the following:
   * Handguns with the original serial number removed or obliterated
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Waiting Period
 

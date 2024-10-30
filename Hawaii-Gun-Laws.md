@@ -18,7 +18,12 @@ Hawaii’s gun laws have evolved significantly over the past decade, reflecting 
 
 Hawaii enforces strict firearm registration and permit requirements for all firearm acquisitions, including long guns and handguns.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Ammunition Purchase Restrictions (2014)
 
@@ -36,7 +41,14 @@ The state enhances background checks by requiring them for all firearm sales, in
 
 Hawaii introduces Extreme Risk Protection Orders (ERPO), allowing law enforcement and family members to seek temporary firearm removal for individuals deemed a risk.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Enhanced Reporting of Mental Health Records (2018)
 

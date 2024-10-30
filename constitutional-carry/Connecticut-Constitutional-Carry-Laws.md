@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 In 2012, twenty children and six adults were killed at Sandy Hook Elementary School in Newtown, Connecticut, in the deadliest elementary school shooting in U.S. history. Since then, efforts to prevent gun violence and enhance gun safety have increased significantly.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Connecticut’s Gun Laws
 
@@ -84,7 +89,14 @@ You cannot own or possess a firearm if you:
 
 To own a handgun or semi-automatic centerfire rifle accepting over five rounds, you must be 21 years old.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### License Requirements
 

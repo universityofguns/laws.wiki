@@ -21,7 +21,12 @@ Kansas allows both permitless open carry and concealed carry. Here are the key d
   * **Carry Handgun Licenses (CCHLs):** Available to residents and military stationed in Kansas. Minimum age for a provisional CCHL is 18; standard CCHL requires applicants to be 21. Completion of an 8-hour handgun safety and training course approved by the attorney general is mandatory.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Purchasing and Possession
 
@@ -50,7 +55,14 @@ Kansas adheres to Castle Doctrine and “stand your ground” principles:
 
 These laws empower individuals to defend themselves and their property under reasonable circumstances throughout Kansas.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Kansas Gun Laws at a Glance
 
@@ -200,7 +212,13 @@ Are “No Weapons Allowed” signs enforced in Kansas?
 
 No, Kansas law does not recognize “No Weapons Allowed” signs.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*UmVcdbz7GlGdNVJMx2tkag.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 **Preemption?**
 
@@ -669,5 +687,5 @@ Places off-limits even with a permit/license:
 
 * * *
 
-
+[![](https://cdn-images-1.medium.com/max/2560/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
 

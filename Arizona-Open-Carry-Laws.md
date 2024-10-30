@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Arizona’s gun laws have experienced significant changes, reflecting evolving attitudes toward firearm ownership and regulations within the state. From concealed carry laws to background checks, these amendments aim to balance Second Amendment rights with public safety concerns. This article presents a comprehensive overview of the key developments in Arizona’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Key Changes in Arizona’s Gun Laws (2013–2023)
 
@@ -54,7 +59,14 @@ The state tightens the requirements for concealed carry permits by introducing m
 
 Arizona addresses concerns about untraceable “ghost guns” by introducing measures to regulate and track homemade firearms.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — Firearm Purchase Waiting Period Consideration
 

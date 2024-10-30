@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Louisiana’s gun laws have seen notable changes, reflecting the state’s commitment to preserving Second Amendment rights while addressing evolving perspectives on firearm ownership and public safety. From concealed carry to background checks, these developments aim to find a balance between responsible gun ownership and community security. This article presents a comprehensive overview of the key advancements in Louisiana’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
   * **2013 — Concealed Carry Law Enhancement:**
   * Louisiana enacts legislation to simplify the process for obtaining a concealed carry permit, emphasizing responsible firearm ownership.
@@ -36,7 +41,14 @@ Over the past ten years, Louisiana’s gun laws have seen notable changes, refle
   * Legislation is introduced to require reporting lost or stolen firearms to law enforcement, aiming to prevent potential diversion to illegal markets.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **2021 — Firearm Storage Recommendations:**
   * Louisiana introduces guidelines promoting responsible firearm storage practices, particularly in households with minors, to prevent unauthorized access.

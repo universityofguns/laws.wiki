@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, Alaska’s gun laws have undergone significant changes, reflecting evolving perspectives on firearm ownership and regulations in the state. From concealed carry permits to background checks, these revisions have aimed to balance individual rights with public safety concerns. Here is a comprehensive overview of the key changes in Alaska’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Removal of Concealed Carry Permit Requirement
 
@@ -57,7 +62,14 @@ Over the past decade, Alaska’s gun laws have undergone significant changes, re
   * Alaska enacts a “Red Flag” law, allowing law enforcement and family members to seek temporary firearm removal orders for individuals deemed to pose a risk to themselves or others.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2020 — Prohibition of 3D-Printed Firearms
 

@@ -16,7 +16,12 @@ Massachusetts has some of the strictest gun laws in the nation. The state has ex
 
 Strong gun control laws do not resolve all public safety concerns related to firearm violence. Those ineligible to buy or possess a gun in Massachusetts may travel to a state with few restrictions to obtain a weapon.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 Faced with the constitutional right to bear arms as written in the Second Amendment of the U.S. Constitution, states must also balance their gun regulations with the rights of law-abiding gun owners.
 
@@ -89,7 +94,14 @@ Massachusetts General Laws (M.G.L.)
   * Section 131R to Section 131Y: Extreme risk protection order
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
   * **Chapter 269, Crimes Against Public Peace**
   * Section 10: Carrying dangerous weapons

@@ -16,7 +16,12 @@ Gun control laws in the United States encompass a combination of federal and sta
 
 Federal regulation of firearms began significantly with the National Firearms Act (NFA) in the 1930s, which imposed taxes on manufacturing specific firearms such as machine guns, short-barreled shotguns, and rifles with barrels under 18 inches, as well as silencers and mufflers, and required their registration.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 The Gun Control Act of 1968 (GCA) amended and expanded NFA provisions, broadening the list of prohibited persons who are barred from possessing or owning firearms. In the 1990s, the National Instant Criminal Background Check System (NICS) was established under federal law.
 
@@ -30,7 +35,14 @@ In 2017, North Dakota enacted Constitutional Carry legislation, allowing residen
 
 There has been debate regarding the legality of carrying loaded firearms in vehicles under Constitutional Carry. The North Dakota Attorney General issued an opinion affirming that eligible individuals under Constitutional Carry can transport loaded firearms if they possess a valid state driver’s license or ID upon law enforcement request, now incorporated into state law.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Details about North Dakota’s Gun Control Laws
 

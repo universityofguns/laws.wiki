@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past ten years, Arkansas’s gun laws have seen significant changes, reflecting shifts in public opinion, legislative priorities, and attitudes towards firearms. From concealed carry laws to background checks, these amendments have aimed to strike a balance between protecting Second Amendment rights and ensuring public safety. Here’s a comprehensive overview of key developments in Arkansas’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Background Checks and Concealed Carry
 
@@ -41,7 +46,14 @@ Over the past ten years, Arkansas’s gun laws have seen significant changes, re
   * Legislation introduces an “enhanced” concealed carry permit option, requiring additional training and expanding locations where firearms can be carried.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2017 — Stand Your Ground and Castle Doctrine
 

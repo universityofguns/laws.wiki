@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Over the past decade, Arizona’s gun laws have evolved significantly, reflecting shifting attitudes toward firearm ownership and regulations within the state. From concealed carry laws to background checks, these revisions have aimed to balance Second Amendment rights with public safety concerns. Here’s a comprehensive overview of key developments in Arizona’s gun laws and regulations from 2013 to 2023:
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Background Checks and Private Sales
 
@@ -101,7 +106,14 @@ Over the past decade, Arizona’s gun laws have evolved significantly, reflectin
   * Proposed legislation aims to mandate background checks for all ammunition sales, stimulating discussions on responsible gun ownership.
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 The past decade has seen dynamic changes in Arizona’s gun laws, with ongoing debates on concealed carry, background checks, and “red flag” laws shaping the state’s approach to firearm regulation. Balancing individual rights with public safety remains a critical challenge as Arizona continues to navigate these complexities. Informed dialogue among stakeholders, policymakers, and citizens will be crucial in shaping the future of gun regulations in Arizona.
 

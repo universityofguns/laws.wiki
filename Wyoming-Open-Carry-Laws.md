@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Wyoming’s approach to gun control is among the most permissive in the United States, reflecting its commitment to Second Amendment rights while addressing public safety concerns. Here’s an overview of Wyoming’s gun laws and regulations, focusing on recent developments from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Gun Control Laws in Wyoming
 
@@ -34,7 +39,14 @@ The Wyoming Attorney General’s office issues permits through local sheriff’s
 
 Certain locations prohibit firearms, including law enforcement facilities, detention centers, courtrooms, and school grounds.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 #### Specific Regulations and Exceptions
 

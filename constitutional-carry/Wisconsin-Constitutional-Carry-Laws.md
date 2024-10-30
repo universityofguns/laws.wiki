@@ -18,7 +18,12 @@ Gun rights advocates argue that increasing gun ownership among law-abiding citiz
 
 Wisconsin gun laws aim to balance supporting citizens’ gun rights with maintaining reasonable regulations.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Supreme Court Rulings and the Second Amendment
 
@@ -110,7 +115,14 @@ The following firearms are illegal to possess in Wisconsin with limited exceptio
 
 Wisconsin does not have a specific waiting period for purchasing a gun. However, Wisconsin law requires federally licensed firearm dealers to complete a background check that may take up to five days.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Who Can’t Own Guns?
 

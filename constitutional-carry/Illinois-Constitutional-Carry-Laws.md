@@ -16,7 +16,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 In Illinois, both federal laws (such as the Brady Handgun Violence Prevention Act and the National Firearms Act) and state laws play crucial roles in determining firearm legality, ownership criteria, and possession regulations. Federal laws provide a framework for interstate commerce in firearms and regulate certain categories of prohibited persons, while state laws add specific provisions tailored to local needs and circumstances.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Prohibited Weapons
 
@@ -44,7 +49,14 @@ By maintaining a balance between public safety concerns and the rights of gun ow
   * Illinois Statutes Public Safety: Chapter 430, Sections 65 through 67
 
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Illegal Arms
 

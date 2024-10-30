@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Efforts to address gun violence have intensified in response to rising firearm deaths and mass shootings. While federal regulations exist, state-level legislation plays a pivotal role due to political challenges in Congress, resulting in varying laws across states like Washington.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### Federal Firearms Law
 
@@ -39,7 +44,14 @@ Washington voters have enacted several laws through ballot initiatives:
 
 To carry a concealed firearm in Washington, applicants must obtain a concealed pistol license (CPL) from local law enforcement, meeting age requirements, passing background checks, and other criteria.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### Location Restrictions for Firearms
 

@@ -14,7 +14,12 @@ Legal information provided is for reference and not legal advice. Consult an att
 
 Connecticut’s gun laws have evolved significantly over the past ten years, reflecting the state’s continuous efforts to address firearm safety and responsible ownership. From background checks to assault weapon bans, these changes aim to balance Second Amendment rights with the well-being of the community. This article presents a comprehensive overview of the key developments in Connecticut’s gun laws and regulations from 2013 to 2023.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*aCmvRhaa5Xjz4zDZxHzAjg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
 
 ### 2013 — Comprehensive Firearm Safety Law
 
@@ -56,7 +61,14 @@ Legislation mandates permits for purchasing ammunition, providing an additional 
 
 Connecticut revises the definition of “assault weapons” and further restricts their ownership and sale.
 
-[![](https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png)](https://serp.ly/ccw)[👆 Click to get your CCW permit online in just minutes!](https://serp.ly/ccw)
+
+<a href="https://serp.ly/ccw">
+<div>
+    <img src="https://cdn-images-1.medium.com/max/1200/1*TMCVgNoKp2NAtvLSAMkaJg.png" alt="CCW permit">
+    👆 Click to get your CCW permit online in just minutes!
+</div>
+</a>
+
 
 ### 2022 — Age Limit for Long Gun Purchases Raised
 
