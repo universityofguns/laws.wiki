@@ -17,4 +17,4 @@
 
 <br><br><br>
 
-<p align="center"><a href="https://serp.ly/ccw"><img width="100%" src="https://gunforhire.com/academy/wp-content/uploads/sites/2/2020/07/conceal-carry-utah.jpg" alt=""></a></p>
+<p align="center"><a href="https://serp.ly/ccw"><img width="100%" src="https://i.ytimg.com/vi/tTCd-4rWDkc/sddefault.jpg" alt=""></a></p>
