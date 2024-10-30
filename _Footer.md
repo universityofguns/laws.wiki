@@ -1,0 +1,4 @@
+- [University of Guns](https://universityofguns.com)
+- [Github](https://github.com/universityofguns)
+- [Laws](https://github.com/universityofguns/laws)
+- [Wiki](https://github.com/universityofguns/laws/wiki)
