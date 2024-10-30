@@ -1,5 +1,5 @@
 * [[Home]]
-* CCW Laws
+* [[Concealed Carry Laws]]
 * [[Open Carry Laws]]
 
 
