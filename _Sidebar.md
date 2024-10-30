@@ -1,7 +1,7 @@
-* [[USA Firearm Laws]]
-* [[Concealed Carry Laws]]
-* [[Constitutional Carry Laws]]
-* [[Open Carry Laws]]
+* [[State Laws | USA Firearm Laws]]
+* [[Concealed Carry | Concealed Carry Laws]]
+* [[Constitutional Carry | Constitutional Carry Laws]]
+* [[Open Carry | Open Carry Laws]]
 
 
 ------------------
