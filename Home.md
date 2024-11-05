@@ -1,4 +1,4 @@
-# Wiki Sitemap
+# Sitemap
 
 ## [[Gun Laws by State | USA Firearm Laws]]
 
